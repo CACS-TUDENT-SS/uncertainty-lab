@@ -4,6 +4,9 @@ A static web app for IB Physics and Chemistry lab data. Paste a table and get a 
 
 Everything runs in the browser. There is no build step and no backend.
 
+Live site: <https://cacs-tudent-ss.github.io/uncertainty-lab/>  
+Source: <https://github.com/CACS-TUDENT-SS/uncertainty-lab>
+
 ## Run it locally
 
 From the project folder:
@@ -44,7 +47,7 @@ tests/uncertainty.test.mjs  Focused maths checks
 
 ## Track usage with GoatCounter (free)
 
-The app counts page views and anonymous click events only when an endpoint is set.
+The app counts page views and anonymous click events only when an endpoint is set. The live site uses the `cricket` site (`https://cricket.goatcounter.com/count`).
 
 1. Create a free site at <https://www.goatcounter.com/>. Pick a site code, for example `yourlab`.
 2. Open `config.js` and set:
@@ -62,6 +65,8 @@ Events sent: `analysis-complete`, `example-physics`, `example-chemistry`, `expor
 Leave `goatcounterUrl` empty to turn tracking off. Local previews are not tracked.
 
 ## Collect feedback with Tally (free)
+
+The live feedback form is <https://tally.so/r/2jkvdA> (form ID `2jkvdA`).
 
 1. Create a free form at <https://tally.so/>. Suggested questions:
    - What were you trying to do?
@@ -83,7 +88,7 @@ If you want a fallback link before Tally is ready, set `feedback.contactEmail` o
 
 ## Host for free on GitHub Pages
 
-The site uses only relative paths, so it works at `https://<user>.github.io/<repo>/`.
+The live site is deployed from <https://github.com/CACS-TUDENT-SS/uncertainty-lab> with the workflow in `.github/workflows/pages.yml`. To host a copy, the site uses only relative paths, so it works at `https://<user>.github.io/<repo>/`.
 
 1. Create a new **public** repository on GitHub (for example `uncertainty-lab`) without a README.
 2. In this folder, connect the repo and push `main`:
