@@ -1,0 +1,6 @@
+.freebuff/
+.cloud-attachments/
+.DS_Store
+*.log
+tests/__screenshots__/
+node_modules/
